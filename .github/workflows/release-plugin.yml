@@ -22,6 +22,9 @@ jobs:
         with:
           node-version: '24'
 
+      - name: Run plugin unit tests
+        run: node --test tests/*.test.mjs
+
       - name: Validate and pack all official plugins
         run: |
           for dir in plugins/*/; do
