@@ -1,0 +1,48 @@
+.looma-split-sync-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.looma-split-sync-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  border: 1px solid var(--looma-border-subtle);
+  background: var(--looma-bg-elevated);
+  color: var(--looma-fg-secondary);
+  transition:
+    background-color 0.14s ease,
+    color 0.14s ease,
+    border-color 0.14s ease;
+}
+
+.looma-split-sync-pill:hover {
+  background: var(--looma-bg-hover);
+  color: var(--looma-fg-primary);
+}
+
+.looma-split-sync-pill.is-active {
+  background: var(--looma-accent-soft);
+  color: var(--looma-accent);
+  border-color: color-mix(in srgb, var(--looma-accent) 38%, transparent);
+}
+
+.looma-split-sync-pill.is-muted {
+  opacity: 0.78;
+}
+
+.looma-split-sync-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+  flex-shrink: 0;
+}

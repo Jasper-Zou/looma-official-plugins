@@ -1,0 +1,16 @@
+{
+  "id": "official.split-scroll-sync",
+  "name": "分屏精准同步滚动与定位",
+  "version": "1.0.0",
+  "apiVersion": "^1.0.0",
+  "engines": {
+    "looma": "^1.0.0"
+  },
+  "main": "index.js",
+  "styles": "styles.css",
+  "description": "左右分屏下基于全块级源码行号的分段线性严格对齐双向同步滚动；支持自由开关同步滚动、独立模式下可选点击文本双向跳转定位，以及左侧大纲智能路由至当前活跃编辑侧。",
+  "author": "Looma Core",
+  "license": "MIT",
+  "repository": "https://github.com/Jasper-Zou/looma-official-plugins",
+  "capabilities": ["ui.slot", "style.tokens"]
+}
