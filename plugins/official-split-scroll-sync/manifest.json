@@ -1,7 +1,7 @@
 {
   "id": "official.split-scroll-sync",
   "name": "分屏精准同步滚动与定位",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "apiVersion": "^1.0.0",
   "engines": {
     "looma": "^1.0.0"

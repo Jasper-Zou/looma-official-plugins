@@ -505,6 +505,7 @@ export function activate(ctx) {
           const label1 = document.createElement('span');
           syncBtn.appendChild(dot1);
           syncBtn.appendChild(label1);
+          syncBtn.addEventListener('mousedown', (e) => e.preventDefault());
           syncBtn.addEventListener('click', () => toggleSync());
 
           const locateBtn = document.createElement('button');
@@ -516,6 +517,7 @@ export function activate(ctx) {
           const label2 = document.createElement('span');
           locateBtn.appendChild(dot2);
           locateBtn.appendChild(label2);
+          locateBtn.addEventListener('mousedown', (e) => e.preventDefault());
           locateBtn.addEventListener('click', () => toggleClickLocate());
 
           group.appendChild(syncBtn);
